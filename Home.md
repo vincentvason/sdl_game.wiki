@@ -7,11 +7,9 @@ This project includes two sections:
 ## Game Programming using Low-Level C++ and SDL 
 
 The highlights of this project are as follows:
-- State Patterns
 - Enemy AI and Pathfinding System
 
 ## Level Editor (WPF application)
 
 The highlights of this project are as follows:
-- Grid System
 - .NET 8.0 feature used in this program.
