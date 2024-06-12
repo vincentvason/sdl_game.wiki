@@ -1,4 +1,4 @@
-# Enemy's AI & Pathfinding System
+# Enemy AI & Pathfinding System
 AI & Pathfinding System is one of the highlights of this project. Enemies in this game mainly use the A* search algorithm. This part of the code is in the <code>SetEnemyMovement()</code> function (Line 60) in [<code>stage.cpp</code>](https://github.com/vincentvason/sdl_game/blob/main/WitchInTheWoods/WitchInTheWoods/stage.cpp) file. The objective of this function is to set movement for each enemy according to the position of the player and the layout of the stage.
 
 ![image](https://github.com/vincentvason/sdl_game/assets/15789782/eb09fb42-5422-4a0b-83e2-ca0d411508df)
